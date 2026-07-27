@@ -55,7 +55,7 @@ The analysis answers questions like:
 ## 📸 Results
 
 ### 1. Monthly Sales Trend
-> *(Add Graph Screenshot Here)*
+ ![Monthly Sales Trend](Images/1.png)
 
 ### 2. Sales by Product Category
 > *(Add Graph Screenshot Here)*
