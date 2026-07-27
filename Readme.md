@@ -107,4 +107,6 @@ Sales_Analysis_EDA/
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a Star!
+## Develoved by 
+-  Rishav Jha
+-  NIT Raipur
