@@ -58,13 +58,13 @@ The analysis answers questions like:
  ![Monthly Sales Trend](Images/1.png)
 
 ### 2. Sales by Product Category
- ![Monthly Sales Trend](Images/2.png)
+ ![Sales by Product Category](Images/2.png)
 
-### 3. Profit Analysis
- ![Monthly Sales Trend](Images/3.png)
+### 3. Sub-Category wise Analysis
+ ![Sub-Category wise Analysis](Images/3.png)
 
-### 4. Business Insights Dashboard
- ![Monthly Sales Trend](Images/4png)
+### 4. Monthly Profit Analysis
+ !Monthly Profit Analysis](Images/4.png)
 
 ---
 
